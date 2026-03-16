@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My MK Page</title>
+<style>
+body{
+font-family:Arial;
+text-align:center;
+background:#0f172a;
+color:white;
+padding-top:120px;
+}
+
+h1{
+font-size:40px;
+}
+
+p{
+font-size:20px;
+}
+
+button{
+padding:10px 20px;
+background:#22c55e;
+border:none;
+border-radius:6px;
+color:white;
+cursor:pointer;
+}
+
+button:hover{
+background:#16a34a;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Welcome to My MK Page 🚀</h1>
+<p>This website was created using GitHub Pages</p>
+
+<button onclick="alert('Hello Manikandan!')">Click Me</button>
+
+</body>
+</html>    
